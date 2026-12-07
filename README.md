@@ -33,6 +33,7 @@ A curated list of Awesome WordPress Theme, Plugins and Framework development Res
 * [Hookr](http://hookr.io/) - A WordPress Hook/API Index
 * [sixrevisions.com](http://sixrevisions.com/wordpress/wordpress-plugin-development-tips/) - WordPress Plugin Development Tips
 * [WP REST API](http://wp-api.org/) - Access your WordPress site’s data through an easy-to-use HTTP REST API.
+* [WooCommerce Performance Checklist](https://github.com/IMADOCO/woocommerce-performance-checklist) - A practical checklist for diagnosing WooCommerce performance issues, covering caching, database optimization, HPOS, and checkout performance.
 	
 ## Theme Development
 * [WordPress Theme Development Codex](http://codex.wordpress.org/Theme_Development) - WordPress theme development codex by WordPress.org.
