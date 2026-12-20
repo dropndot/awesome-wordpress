@@ -101,6 +101,7 @@ http://imagesloaded.desandro.com
 *List of some userful services for WordPress platform*
 * [ManageWP](https://managewp.com/) - Manage all your WordPress sites from one powerful dashboard.
 * [InfiniteWP](http://infinitewp.com/) - Never login to your WordPress dashboards ever again. Control ALL your sites from a single, powerful admin panel.
+* [Beepo](https://github.com/adam-computer/beepo-wp) - Push alerts to your phone for form entries, comments, PHP errors, security events and WooCommerce orders, with buttons to approve, mark spam or complete right from the lock screen.
 
 ## Theme Resources
 *Sometimes you need to find some creative commons stock photos to use on your premium WordPress Theme demo, Here are some urls for you.*
